@@ -10,6 +10,7 @@ use App\Http\Controllers\AdminController;
 Route::get('/', [DoctorRegistrationController::class, 'create']);
 Route::post('/doctor-form', [DoctorRegistrationController::class, 'store'])->name('doctor.store');
 Route::post('/check-unique', [DoctorRegistrationController::class, 'checkUnique'])->name('doctor.checkUnique');
+Route::post('/doctor/check-quota',   [DoctorRegistrationController::class, 'checkQuota'])->name('doctor.checkQuota');  // ← NEW
 
 
 Route::prefix('admin')->group(function () {
