@@ -256,12 +256,8 @@
                         <span class="field-error" id="err_doctor_qualification"></span>
                     </div>
                 </div>
-            </div>
 
-            <!-- SECTION 3: Medical Registration -->
-            <div class="card-section">
-                <div class="section-title">Medical Registration</div>
-                <div class="form-grid">
+                <div class="form-grid" style="margin-top: 20px;">
                     <div class="field">
                         <label for="registration_state">Registration State <span class="req">*</span></label>
                         <input type="text" id="registration_state" name="registration_state"
